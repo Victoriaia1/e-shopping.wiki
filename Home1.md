@@ -36,4 +36,4 @@ https://ufile.io/gq3j93wo
 
 ## Meeting reports
 
-# Gant chart
+# Gantt chart
