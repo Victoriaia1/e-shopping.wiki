@@ -36,4 +36,5 @@ Malcolm|Accountant|-|L|L|Accounting for the economic activity process in the who
 
 ## Meeting reports
 
-# Gantt chart
+## Gantt chart
+[Gantt chart](https://ufile.io/58csrth0)
